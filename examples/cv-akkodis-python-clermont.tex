@@ -1,0 +1,71 @@
+%!TEX TS-program = xelatex
+%!TEX encoding = UTF-8 Unicode
+
+\documentclass[10pt, a4paper]{awesome-cv}
+\geometry{left=1.4cm, top=.4cm, right=1.4cm, bottom=1.2cm, footskip=.5cm}
+\setbool{acvSectionColorHighlight}{false}
+\renewcommand{\acvHeaderSocialSep}{\quad\textbar\quad}
+\renewcommand{\acvSectionTopSkip}{1mm}
+\renewcommand{\acvSectionContentTopSkip}{1.5mm}
+\providecommand{\faSquareGithub}{\faGithub}
+
+\photo[circle,edge,left]{profile.jpeg}
+\name{Frédéric}{Andrian}
+\position{Développeur Python junior{\enskip\cdotp\enskip}Backend, qualité logicielle et CI/CD}
+\mobile{(+33) 769875327}
+\email{fredericj.andrian@gmail.com}
+\github{AndriantsehenoFrederic}
+\linkedin{FredericAndriantseheno}
+
+\begin{document}
+\makecvheader
+\vspace{-0.5mm}
+\makecvfooter{}{F. Andrian~~~·~~~Curriculum Vitae}{}
+
+\cvsection{Profil}
+
+\begin{cvparagraph}
+Ingénieur diplômé de l’ENSC (Bordeaux INP), je suis disponible dès que possible. À l’INRIA, j’ai traduit les besoins des chercheurs en fonctionnalités pour une application Python, conçu et documenté ses API REST, puis mis en place un pipeline d’intégration continue avec GitHub et Docker. Je souhaite mettre cette expérience au service d’applications du secteur automobile et approfondir les tests automatisés, la maintenance et l’optimisation de services Python au sein d’une équipe.
+\end{cvparagraph}
+
+\cvsection{Expériences professionnelles}
+
+\begin{cventries}
+  \cventry
+    {Stagiaire ingénieur de recherche en IA}
+    {INRIA}
+    {Bordeaux, France}
+    {Mars 2026 -- Septembre 2026}
+    {
+      \begin{cvitems}
+        \item {Analyse du besoin des chercheurs et développement en autonomie d’une application web pour retrouver et consulter des articles scientifiques.}
+        \item {Conception d’API REST en Python/FastAPI, documentation avec OpenAPI et stockage des documents et métadonnées dans MongoDB.}
+        \item {Implémentation en Python des traitements de recherche documentaire et intégration du backend à une interface React/Next.js.}
+        \item {Automatisation de la collecte de métadonnées avec des scripts Python exécutés par tâches cron et transmission des résultats par webhooks.}
+        \item {Versionnement avec Git, conteneurisation de composants avec Docker et mise en place d’un pipeline CI/CD sur GitHub.}
+        \item {Exécution de benchmarks sur un cluster HPC sous Linux avec Slurm et analyse des compromis entre qualité des résultats et latence.}
+      \end{cvitems}
+    }
+
+  \cventry
+    {Stagiaire ingénieur de recherche en apprentissage par renforcement}
+    {Université Karunya}
+    {Coimbatore, Inde}
+    {Juin 2025 -- Septembre 2025}
+    {
+      \begin{cvitems}
+        \item {Développement en Python d’un modèle et de son environnement d’entraînement pour la navigation autonome d’un robot hospitalier, puis déploiement et tests sur Raspberry Pi.}
+      \end{cvitems}
+    }
+\end{cventries}
+
+\cvsection{Projets personnels}
+
+\begin{cvparagraph}
+\noindent\textbf{MlLOL.} Application de prédiction pour League of Legends avec préparation des données en Python/Pandas, API FastAPI et interface Next.js. Conteneurisation avec Docker et déploiement sur Azure.\par
+\noindent\textbf{LolEsport.} Application Angular/TypeScript de suivi des compétitions de League of Legends, intégrant l’API PandaScore avec HttpClient et RxJS.
+\end{cvparagraph}
+\input{cv/skills.tex}
+\input{cv/publication.tex}
+\input{cv/education.tex}
+\end{document}
