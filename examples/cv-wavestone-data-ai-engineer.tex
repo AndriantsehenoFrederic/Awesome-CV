@@ -1,0 +1,69 @@
+%!TEX TS-program = xelatex
+%!TEX encoding = UTF-8 Unicode
+
+\documentclass[10pt, a4paper]{awesome-cv}
+
+\geometry{left=1.4cm, top=.4cm, right=1.4cm, bottom=1.2cm, footskip=.5cm}
+\setbool{acvSectionColorHighlight}{false}
+\renewcommand{\acvHeaderSocialSep}{\enskip\textbar\enskip}
+\renewcommand{\acvSectionTopSkip}{1mm}
+\renewcommand{\acvSectionContentTopSkip}{1.5mm}
+\providecommand{\faSquareGithub}{\faGithub}
+
+\photo[circle,edge,left]{profile.jpeg}
+\name{Frédéric}{Andrian}
+\position{Consultant junior Data \& AI Engineer{\enskip\cdotp\enskip}Conception et déploiement de solutions IA}
+\mobile{(+33) 769875327}
+\email{fredericj.andrian@gmail.com}
+\github{AndriantsehenoFrederic}
+\linkedin{FredericAndriantseheno}
+
+\begin{document}
+\makecvheader
+\vspace{-0.5mm}
+\makecvfooter{}{F. Andrian~~~·~~~Curriculum Vitae}{}
+
+\input{cv/summary.tex}
+\cvsection{Expériences professionnelles}
+
+\begin{cventries}
+  \cventry
+    {Stagiaire ingénieur de recherche en IA}
+    {INRIA}
+    {Bordeaux, France}
+    {Mars 2026 -- Septembre 2026}
+    {
+      \begin{cvitems}
+        \item {Conception en autonomie d’une application de recherche bibliographique à partir du besoin des chercheurs de retrouver et de consulter des articles scientifiques.}
+        \item {Développement d’une chaîne RAG pour la recherche d’articles scientifiques : chunking, calcul d’embeddings, indexation dans ChromaDB et recherche sémantique.}
+        \item {Développement d’un agent IA multi-étapes en Python avec l’API OpenAI, appels d’outils, conception des prompts et gestion de l’état, de la mémoire et du contexte.}
+        \item {Conception d’API REST en Python/FastAPI, documentation avec OpenAPI et persistance des documents et des métadonnées dans MongoDB.}
+        \item {Développement de l’interface React/Next.js permettant aux chercheurs de dialoguer avec l’agent et d’utiliser ses outils de recherche.}
+        \item {Conteneurisation de composants avec Docker et mise en place d’un pipeline CI/CD sur GitHub.}
+        \item {Définition et exécution d’un protocole d’évaluation de LLM sur cluster HPC avec Slurm : qualité, latence, temps au premier token et taille du contexte.}
+      \end{cvitems}
+    }
+
+  \cventry
+    {Stagiaire ingénieur de recherche en apprentissage par renforcement}
+    {Université Karunya}
+    {Coimbatore, Inde}
+    {Juin 2025 -- Septembre 2025}
+    {
+      \begin{cvitems}
+        \item {Développement et entraînement en Python d’un modèle d’apprentissage par renforcement pour la navigation autonome d’un robot hospitalier, puis déploiement et optimisation sur Raspberry Pi.}
+      \end{cvitems}
+    }
+\end{cventries}
+\cvsection{Publication scientifique}
+
+\begin{cvparagraph}
+\noindent\textbf{Evaluating Large Language Models for Scientific Paper Search: Retrieval Success and Inference Latency on Mac Studio and NVIDIA A100}\par
+\vspace{1.5pt}
+\noindent L’étude compare huit LLM sur la recherche de 70 articles scientifiques. Elle mesure l’effet de la précision des requêtes sur les résultats et compare les temps de réponse sur Mac Studio et GPU NVIDIA A100.
+\par
+\noindent\href{https://hal.science/hal-05862398/document}{\underline{Lire le PDF sur HAL (2026)}}
+\end{cvparagraph}
+\input{cv/skills.tex}
+\input{cv/education.tex}
+\end{document}
