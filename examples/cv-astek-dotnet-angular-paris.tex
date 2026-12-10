@@ -1,0 +1,78 @@
+%!TEX TS-program = xelatex
+%!TEX encoding = UTF-8 Unicode
+
+\documentclass[10pt, a4paper]{awesome-cv}
+
+\geometry{left=1.4cm, top=.4cm, right=1.4cm, bottom=1.2cm, footskip=.5cm}
+\setbool{acvSectionColorHighlight}{false}
+\renewcommand{\acvHeaderSocialSep}{\enskip\textbar\enskip}
+\renewcommand{\acvSectionTopSkip}{1mm}
+\renewcommand{\acvSectionContentTopSkip}{1.5mm}
+\providecommand{\faSquareGithub}{\faGithub}
+
+\photo[circle,edge,left]{profile.jpeg}
+\name{Frédéric}{Andrian}
+\position{Ingénieur développement full-stack junior{\enskip\cdotp\enskip}C\#/.NET et Angular}
+\mobile{(+33) 769875327}
+\email{fredericj.andrian@gmail.com}
+\github{AndriantsehenoFrederic}
+\linkedin{FredericAndriantseheno}
+
+\begin{document}
+\makecvheader
+\vspace{-0.5mm}
+\makecvfooter{}{F. Andrian~~~·~~~Curriculum Vitae}{}
+
+\cvsection{Profil}
+
+\begin{cvparagraph}
+Ingénieur diplômé de l’ENSC (Bordeaux INP), j’ai développé une API REST en C\#/ASP.NET Core dans le cadre d’un projet universitaire et une application web en Angular/TypeScript dans le cadre d’un projet personnel. À l’Inria, j’ai conçu et documenté des API et intégré une interface web au backend. Disponible dès que possible, je souhaite développer et faire évoluer des applications full-stack en C\#/.NET et Angular, de la conception à la livraison.
+\end{cvparagraph}
+
+\cvsection{Projets}
+
+\begin{cvparagraph}
+\noindent\textbf{API de gestion universitaire (projet universitaire).} Développement d’une API REST en C\#/ASP.NET Core, structuration des échanges avec des DTO et documentation Swagger/OpenAPI. Persistance via Entity Framework Core et SQLite.\par
+\noindent\textbf{LolEsport (projet personnel).} Développement d’une application Angular/TypeScript pour consulter les ligues, tournois et équipes. Intégration de l’API PandaScore avec HttpClient et RxJS et création de l’interface avec Angular Material.
+\end{cvparagraph}
+
+
+\cvsection{Expériences professionnelles}
+
+\begin{cventries}
+  \cventry
+    {Stagiaire ingénieur de recherche en IA}
+    {INRIA}
+    {Bordeaux, France}
+    {Mars 2026 -- Septembre 2026}
+    {
+      \begin{cvitems}
+        \item {Analyse des besoins des chercheurs et conception en autonomie d’une application de recherche bibliographique.}
+        \item {Développement et documentation d’API REST en Python/FastAPI avec OpenAPI et persistance des données dans MongoDB.}
+        \item {Développement d’une interface React/Next.js et intégration des fonctionnalités de recherche via les API du backend.}
+        \item {Définition et exécution d’un protocole de validation des résultats de recherche et de mesure des temps de réponse.}
+        \item {Gestion du code avec Git, conteneurisation Docker et mise en place d’un pipeline CI/CD sur GitHub.}
+      \end{cvitems}
+    }
+
+  \cventry
+    {Stagiaire ingénieur de recherche en apprentissage par renforcement}
+    {Université Karunya}
+    {Coimbatore, Inde}
+    {Juin 2025 -- Septembre 2025}
+    {
+      \begin{cvitems}
+        \item {Développement et entraînement en Python d’un modèle d’apprentissage par renforcement pour la navigation autonome d’un robot hospitalier, puis déploiement et optimisation sur Raspberry Pi.}
+      \end{cvitems}
+    }
+\end{cventries}
+
+\cvsection{Publication scientifique}
+
+\begin{cvparagraph}
+\noindent\textbf{Evaluating Large Language Models for Scientific Paper Search: Retrieval Success and Inference Latency on Mac Studio and NVIDIA A100}\par
+\noindent Comparaison de huit modèles sur 70 articles et mesure des temps de réponse. \href{https://hal.science/hal-05862398/document}{\underline{Lire le PDF sur HAL (2026)}}
+\end{cvparagraph}
+\input{cv/skills.tex}
+\input{cv/education.tex}
+\end{document}
