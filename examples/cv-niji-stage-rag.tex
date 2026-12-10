@@ -1,0 +1,69 @@
+%!TEX TS-program = xelatex
+%!TEX encoding = UTF-8 Unicode
+
+\documentclass[10pt, a4paper]{awesome-cv}
+
+\geometry{left=1.4cm, top=.4cm, right=1.4cm, bottom=1.2cm, footskip=.5cm}
+\setbool{acvSectionColorHighlight}{false}
+\renewcommand{\acvHeaderSocialSep}{\enskip\textbar\enskip}
+\renewcommand{\acvSectionTopSkip}{1mm}
+\renewcommand{\acvSectionContentTopSkip}{1.5mm}
+\providecommand{\faSquareGithub}{\faGithub}
+
+\photo[circle,edge,left]{profile.jpeg}
+\name{Frédéric}{Andrian}
+\position{Ingénieur IA junior{\enskip\cdotp\enskip}Automatisation documentaire, agents IA et RAG}
+\mobile{(+33) 769875327}
+\email{fredericj.andrian@gmail.com}
+\github{AndriantsehenoFrederic}
+\linkedin{FredericAndriantseheno}
+
+\begin{document}
+\makecvheader
+\vspace{-0.5mm}
+\makecvfooter{}{F. Andrian~~~·~~~Curriculum Vitae}{}
+
+\input{cv/summary.tex}
+\cvsection{Expériences professionnelles}
+
+\begin{cventries}
+  \cventry
+    {Stagiaire ingénieur de recherche en IA}
+    {INRIA}
+    {Bordeaux, France}
+    {Mars 2026 -- Septembre 2026}
+    {
+      \begin{cvitems}
+        \item {Conception en autonomie d’une application pour aider les chercheurs à retrouver des articles scientifiques à partir de leurs questions en langage naturel.}
+        \item {Automatisation en Python de la collecte et de la structuration de métadonnées, avec stockage dans MongoDB et transmission des résultats par webhooks.}
+        \item {Création d’une base de connaissances vectorielle : chunking des documents, calcul des embeddings et indexation dans ChromaDB.}
+        \item {Intégration de la recherche sémantique à un workflow RAG pour fournir à l’agent les passages pertinents selon la demande.}
+        \item {Développement d’un agent multi-étapes en Python avec l’API OpenAI : conception des prompts, appels d’outils et gestion du contexte.}
+        \item {Intégration de l’agent à une application web avec API REST Python/FastAPI documentée via OpenAPI et interface React/Next.js.}
+        \item {Évaluation de la qualité de recherche et de la latence des LLM sur cluster HPC. Conteneurisation Docker et CI/CD avec GitHub.}
+      \end{cvitems}
+    }
+
+  \cventry
+    {Stagiaire ingénieur de recherche en apprentissage par renforcement}
+    {Université Karunya}
+    {Coimbatore, Inde}
+    {Juin 2025 -- Septembre 2025}
+    {
+      \begin{cvitems}
+        \item {Développement et entraînement en Python d’un modèle d’apprentissage par renforcement pour la navigation autonome d’un robot hospitalier, puis déploiement et optimisation sur Raspberry Pi.}
+      \end{cvitems}
+    }
+\end{cventries}
+\cvsection{Publication scientifique}
+
+\begin{cvparagraph}
+\noindent\textbf{Evaluating Large Language Models for Scientific Paper Search: Retrieval Success and Inference Latency on Mac Studio and NVIDIA A100}\par
+\vspace{1.5pt}
+\noindent L’étude compare huit LLM sur la recherche de 70 articles scientifiques. Elle mesure l’effet de la précision des requêtes sur les résultats et compare les temps de réponse sur Mac Studio et GPU NVIDIA A100.
+\par
+\noindent\href{https://hal.science/hal-05862398/document}{\underline{Lire le PDF sur HAL (2026)}}
+\end{cvparagraph}
+\input{cv/skills.tex}
+\input{cv/education.tex}
+\end{document}
